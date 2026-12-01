@@ -8,30 +8,6 @@
     <display-name lang="ms">Al-Quran Live</display-name>
     <icon src="https://www.mta.tv/images/channels/QuranLive.png"/>
   </channel>
-  <programme start="20261129000000 +0800" stop="20261129060000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 1)</title>
-  </programme>
-  <programme start="20261129060000 +0800" stop="20261129120000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 2)</title>
-  </programme>
-  <programme start="20261129120000 +0800" stop="20261129180000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 3)</title>
-  </programme>
-  <programme start="20261129180000 +0800" stop="20261130000000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 4)</title>
-  </programme>
-  <programme start="20261130000000 +0800" stop="20261130060000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 1)</title>
-  </programme>
-  <programme start="20261130060000 +0800" stop="20261130120000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 2)</title>
-  </programme>
-  <programme start="20261130120000 +0800" stop="20261130180000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 3)</title>
-  </programme>
-  <programme start="20261130180000 +0800" stop="20261201000000 +0800" channel="mekkah">
-    <title lang="ms">Siaran Langsung Makkah (Sesi 4)</title>
-  </programme>
   <programme start="20261201000000 +0800" stop="20261201060000 +0800" channel="mekkah">
     <title lang="ms">Siaran Langsung Makkah (Sesi 1)</title>
   </programme>
@@ -44,29 +20,29 @@
   <programme start="20261201180000 +0800" stop="20261202000000 +0800" channel="mekkah">
     <title lang="ms">Siaran Langsung Makkah (Sesi 4)</title>
   </programme>
-  <programme start="20261129000000 +0800" stop="20261129060000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 1)</title>
+  <programme start="20261202000000 +0800" stop="20261202060000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 1)</title>
   </programme>
-  <programme start="20261129060000 +0800" stop="20261129120000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 2)</title>
+  <programme start="20261202060000 +0800" stop="20261202120000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 2)</title>
   </programme>
-  <programme start="20261129120000 +0800" stop="20261129180000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 3)</title>
+  <programme start="20261202120000 +0800" stop="20261202180000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 3)</title>
   </programme>
-  <programme start="20261129180000 +0800" stop="20261130000000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 4)</title>
+  <programme start="20261202180000 +0800" stop="20261203000000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 4)</title>
   </programme>
-  <programme start="20261130000000 +0800" stop="20261130060000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 1)</title>
+  <programme start="20261203000000 +0800" stop="20261203060000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 1)</title>
   </programme>
-  <programme start="20261130060000 +0800" stop="20261130120000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 2)</title>
+  <programme start="20261203060000 +0800" stop="20261203120000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 2)</title>
   </programme>
-  <programme start="20261130120000 +0800" stop="20261130180000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 3)</title>
+  <programme start="20261203120000 +0800" stop="20261203180000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 3)</title>
   </programme>
-  <programme start="20261130180000 +0800" stop="20261201000000 +0800" channel="alquran">
-    <title lang="ms">Al-Quran Live (Sesi 4)</title>
+  <programme start="20261203180000 +0800" stop="20261204000000 +0800" channel="mekkah">
+    <title lang="ms">Siaran Langsung Makkah (Sesi 4)</title>
   </programme>
   <programme start="20261201000000 +0800" stop="20261201060000 +0800" channel="alquran">
     <title lang="ms">Al-Quran Live (Sesi 1)</title>
@@ -78,6 +54,30 @@
     <title lang="ms">Al-Quran Live (Sesi 3)</title>
   </programme>
   <programme start="20261201180000 +0800" stop="20261202000000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 4)</title>
+  </programme>
+  <programme start="20261202000000 +0800" stop="20261202060000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 1)</title>
+  </programme>
+  <programme start="20261202060000 +0800" stop="20261202120000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 2)</title>
+  </programme>
+  <programme start="20261202120000 +0800" stop="20261202180000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 3)</title>
+  </programme>
+  <programme start="20261202180000 +0800" stop="20261203000000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 4)</title>
+  </programme>
+  <programme start="20261203000000 +0800" stop="20261203060000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 1)</title>
+  </programme>
+  <programme start="20261203060000 +0800" stop="20261203120000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 2)</title>
+  </programme>
+  <programme start="20261203120000 +0800" stop="20261203180000 +0800" channel="alquran">
+    <title lang="ms">Al-Quran Live (Sesi 3)</title>
+  </programme>
+  <programme start="20261203180000 +0800" stop="20261204000000 +0800" channel="alquran">
     <title lang="ms">Al-Quran Live (Sesi 4)</title>
   </programme>
 </tv>
